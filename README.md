@@ -1,3 +1,16 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:990011,100:ff7055&height=180&section=header&text=YT%20Downloader&fontColor=ffffff&fontSize=48" alt="YT Downloader" width="100%">
+
+![Windows](https://img.shields.io/badge/Windows-c1121f?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-c1121f?style=for-the-badge&logo=powershell&logoColor=white)
+![Size](https://img.shields.io/badge/Size-~120_KB-c1121f?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-c1121f?style=for-the-badge)
+
+<img src="Screenshots/front-page.png" alt="Home screen" width="800">
+
+</div>
+
 # YT Downloader
 
 > **Tiny app: about 120 KB.** No installer. Extract and run.
