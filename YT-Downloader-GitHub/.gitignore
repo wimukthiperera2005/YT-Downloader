@@ -1,0 +1,13 @@
+*.log
+settings.json
+config.json
+history.json
+queue.json
+usage.json
+watch.json
+checked.txt
+*.zip
+*.part
+*.mp4
+*.mp3
+*.lnk
