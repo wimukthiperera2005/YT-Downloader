@@ -64,7 +64,10 @@ The app is by Wimukthi. It relies on these projects, which belong to their own a
 | [Deno](https://github.com/denoland/deno) | JavaScript runtime | MIT |
 | [Nerd Fonts](https://github.com/ryanoasis/nerd-fonts) | Icons (installed by the user) | Various |
 
+Developed with AI assistance (Claude).
+
 Early interface ideas were inspired by [tdl-next](https://github.com/beautifulrem/tdl-next).
+
 
 ## License
 The app's own code is released under the MIT License. See `LICENSE`. Third-party tools keep their own licenses.
